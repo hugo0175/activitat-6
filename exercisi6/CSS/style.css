@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+body {
+    display: block;
+    margin-inline: auto;
+    /* width: 60%; */
+    /* padding: 40px; */
+    /* background-color: rgb(41, 39, 39); */
+    /* border: 40px solid rgb(39, 39, 39);
+    border-radius: 20px;
+    border: cover; */
+}
+
+header {
+    /* width: 1599px; */
+    height: 500px;
+    /* padding-right: 20px; */
+    background-image: url("../IMG/hobbit_bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    clip-path: polygon(0 0, 100% 0, 100% 86%, 0 97%);
+    padding-left: 650px;
+    /* padding-top: 500px; */
+
+}
+
+main {
+    /* margin negativo */
+}
+
+.titulo {
+    color: white;
+}
+
+.subtitulo {
+    color: white;
+}
+
+.pg {
+    border-radius: 5px;
+    background-color: yellow;
+    color: black;
+    font-size: 40px;
+
+}
+
+.lik {
+    color: white;
+    display: inline-block;
+    padding-top: 20px;
+
+}
+
+.titulo {
+    padding-top: 280px;
+    font-size: 90px;
+}
+
+.subtitulo {
+    color: gray;
+}
+
+.por {
+    margin-top: -300px;
+    position: relative;
+    width: 300px;
+    margin-left: 100px;
+}
+
+.left {
+    text-align: left;
+    font-size: 25px;
+    width: 1000px;
+    padding-left: 600px;
+    margin-top: 10px;
+}
+
+.cat {
+    position: relative;
+    top: -150px;
+    margin-left: -500px;
+    display: flex;
+    flex-wrap: wrap;
+    align-self: flex-start;
+    /* border: 1px solid red; */
+    width: 150px;
+}
+
+.tip {
+    display: block;
+    align-self: flex-end;
+    background-color: wheat;
+    height: 27px;
+    padding: 5px;
+    width: auto;
+    border-radius: 10px;
+
+}
+
+.right {
+    /* text-align: center; */
+    margin-top: 60px;
+    margin-right: 20px;
+    margin-left: 600px;
+}
